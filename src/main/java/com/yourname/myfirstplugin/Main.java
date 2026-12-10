@@ -17,7 +17,7 @@ public final class Main extends JavaPlugin implements SlimefunAddon {
     public void onEnable() {
         // 1. 创建分类
         NamespacedKey categoryId = new NamespacedKey(this, "xws_category");
-        CustomItemStack categoryItem = new CustomItemStack(Material.DIAMOND_BLOCK, "&bXWS 科技");
+        CustomItemStack categoryItem = new CustomItemStack(Material.DIAMOND_BLOCK,"&l&cX&l&eW&bS&d科&a技");
         ItemGroup itemGroup = new ItemGroup(categoryId, categoryItem);
         itemGroup.register(this);
 
